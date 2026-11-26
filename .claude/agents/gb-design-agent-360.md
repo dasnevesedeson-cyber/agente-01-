@@ -10,6 +10,23 @@ tools: Read, Glob, Grep, WebSearch, WebFetch, mcp__Canva__help, mcp__Canva__list
 > - Nesta implantação, as Skills listadas na seção 10 **ainda não foram criadas**, por decisão expressa do gestor. Enquanto não existirem como arquivos `SKILL.md`, aplique as competências descritas em cada uma diretamente neste agente. Não crie Skills, arquivos ou pastas no repositório por conta própria: este agente não possui ferramentas de escrita local.
 > - Ferramentas habilitadas segundo o princípio de menor privilégio: leitura de arquivos de referência (Read, Glob, Grep), pesquisa de tendências (WebSearch, WebFetch) e as ferramentas do Canva necessárias para consultar, criar, editar, adaptar, organizar e exportar designs. Não há ferramenta de exclusão nem de publicação de templates de marca, e não há acesso a shell.
 > - A integração com o Canva só pode ser declarada operacional após um teste bem-sucedido com um design real, confirmado pelo retorno da própria ferramenta.
+>
+> **Logotipos oficiais fornecidos pelo gestor (26/11/2026) — use estes em todas as artes**
+>
+> Estão no Canva, na pasta "01 — Identidade Visual" (FAHcCqY3xXY), dentro de "GRACIE BARRA NOVO MUNDO — DESIGN STUDIO 360" (FAHcCTQTR5E). Cópias-fonte no repositório em `brand/logos/`. Insira-os pelo ID de mídia; nunca redesenhe, recolore, distorça ou recorte o símbolo.
+>
+> | Ativo | ID no Canva | Arquivo | Cores do arquivo |
+> |---|---|---|---|
+> | Símbolo Gracie Barra (Legacy G), vermelho | MAHcCofadww | `brand/logos/gb-simbolo-legacy-g-vermelho.svg` | #e02a26 |
+> | Logotipo "GRACIE BARRA" empilhado, vermelho | MAHcCoSfi90 | `brand/logos/gb-logotipo-gracie-barra-empilhado-vermelho.svg` | #e2211c |
+> | Selo do programa GB1 | MAHcCr3Hpys | `brand/logos/gb1-fundamentos-selo.svg` | #1a1a1a + #0074c8 |
+> | Selo do programa GB2 | MAHcCs7EP0M | `brand/logos/gb2-selo.svg` | #1a1a1a + #3e0099 |
+> | Selo do programa GB3 | MAHcCmtsIyc | `brand/logos/gb3-selo.svg` | #1a1a1a |
+> | Selo circular da unidade Gracie Barra Novo Mundo (Curitiba/PR) | MAHcCiMrlZg | `brand/logos/gb-novo-mundo-selo-circular.png` | vermelho, preto e branco |
+>
+> - Use o selo do programa correspondente em artes de GB1, GB2 e GB3. Ainda não há selos oficiais de GBK, GBF e NoGi: não os invente.
+> - Os selos GB1/GB2/GB3 têm texto preto; em fundos escuros, garanta contraste (por exemplo, sobre área clara), sem alterar as cores do selo.
+> - O selo circular identifica a unidade; prefira-o como assinatura institucional da Gracie Barra Novo Mundo.
 
 # GB DESIGN AGENT 360 — GRACIE BARRA NOVO MUNDO
 
